@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Informe KB diario",
+  "type": "object",
+  "required": ["informe", "ventana", "fuente", "generado", "items", "control"],
+  "properties": {
+    "informe": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "ventana": { "type": "string" },
+    "fuente": { "enum": ["correo", "teams", "reuniones"] },
+    "generado": { "type": "string" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tema", "tipo", "cliente", "proyecto", "fecha", "canal", "asunto", "participantes", "contexto", "datos", "decisiones", "pendientes", "posiciones", "estado"],
+        "properties": {
+          "tema": { "type": "string" },
+          "tipo": { "enum": ["reunion", "correo", "chat"] },
+          "cliente": { "type": "string" },
+          "proyecto": { "type": "string" },
+          "fecha": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "canal": { "type": "array", "items": { "type": "string" } },
+          "asunto": { "type": "string" },
+          "participantes": {
+            "type": "array",
+            "items": { "type": "object", "required": ["nombre", "organizacion"], "properties": { "nombre": { "type": "string" }, "organizacion": { "type": "string" } } }
+          },
+          "contexto": { "type": "string" },
+          "datos": { "type": "array", "items": { "type": "string" } },
+          "decisiones": {
+            "type": "array",
+            "items": { "type": "object", "required": ["decision", "quien", "alcance"], "properties": { "decision": { "type": "string" }, "quien": { "type": "string" }, "alcance": { "type": "string" } } }
+          },
+          "pendientes": {
+            "type": "array",
+            "items": { "type": "object", "required": ["accion", "responsable", "vencimiento"], "properties": { "accion": { "type": "string" }, "responsable": { "type": "string" }, "vencimiento": { "type": "string" } } }
+          },
+          "posiciones": {
+            "type": "array",
+            "items": { "type": "object", "required": ["parte", "postura", "argumento"], "properties": { "parte": { "type": "string" }, "postura": { "type": "string" }, "argumento": { "type": "string" } } }
+          },
+          "estado": { "type": "object", "required": ["anterior", "nuevo"], "properties": { "anterior": { "type": "string" }, "nuevo": { "type": "string" } } }
+        }
+      }
+    },
+    "control": {
+      "type": "object",
+      "required": ["fuente", "hilos_detectados", "hilos_leidos", "hilos_con_item", "cobertura_completa", "motivo_cobertura", "items_sin_proyecto", "descartados"],
+      "properties": {
+        "fuente": { "enum": ["correo", "teams", "reuniones"] },
+        "hilos_detectados": { "type": "integer" },
+        "hilos_leidos": { "type": "integer" },
+        "hilos_con_item": { "type": "integer" },
+        "cobertura_completa": { "type": "boolean" },
+        "motivo_cobertura": { "type": "string" },
+        "items_sin_proyecto": { "type": "integer" },
+        "descartados": {
+          "type": "array",
+          "items": { "type": "object", "required": ["motivo", "n", "ejemplos"], "properties": { "motivo": { "type": "string" }, "n": { "type": "integer" }, "ejemplos": { "type": "array", "items": { "type": "string" } } } }
+        }
+      }
+    }
+  }
+}
