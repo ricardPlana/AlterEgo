@@ -1,0 +1,51 @@
+# Plantilla: publica knowledge/ en Azure Blob Storage y lanza el indexador de Azure AI Search.
+# No está probada contra un entorno real: ajusta variables, secretos y nombres antes de usarla.
+name: Publicar índice
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'knowledge/**'
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validar notas
+        run: node scripts/validate.js
+
+      - name: Iniciar sesión en Azure (OIDC)
+        uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Subir notas al contenedor
+        run: |
+          az storage blob upload-batch \
+            --account-name "${{ vars.STORAGE_ACCOUNT }}" \
+            --destination "${{ vars.KB_CONTAINER }}" \
+            --source knowledge \
+            --pattern "*.md" \
+            --overwrite \
+            --auth-mode login
+
+      - name: Lanzar el indexador
+        run: |
+          curl --fail -sS -X POST \
+            "https://${{ vars.SEARCH_SERVICE }}.search.windows.net/indexers/${{ vars.SEARCH_INDEXER }}/run?api-version=2024-07-01" \
+            -H "api-key: ${{ secrets.SEARCH_ADMIN_KEY }}" \
+            -H "Content-Length: 0"

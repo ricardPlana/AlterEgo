@@ -1,0 +1,233 @@
+{
+  "informe": "2026-09-25",
+  "ventana": "2026-09-25 00:00–23:59",
+  "fuente": "correo",
+  "generado": "2026-09-26 06:30",
+  "items": [
+    {
+      "tema": "Norvent Rollout: aceptada la petición de cambio CR-004 (producción en la Fase 1, go-live 2027-02-01)",
+      "tipo": "correo",
+      "cliente": "Norvent Climatización",
+      "proyecto": "Norvent — Rollout D365 F&O",
+      "fecha": "2026-09-25",
+      "canal": [
+        "Correo"
+      ],
+      "asunto": "Norvent · CR-004 firmada",
+      "participantes": [
+        {
+          "nombre": "Andreu Solé",
+          "organizacion": "Norvent Climatización, dirección de operaciones"
+        },
+        {
+          "nombre": "Marta Vilalta",
+          "organizacion": "Algoritmia, PM"
+        },
+        {
+          "nombre": "Ricard Plana",
+          "organizacion": "Algoritmia"
+        },
+        {
+          "nombre": "Iván Font",
+          "organizacion": "Algoritmia"
+        }
+      ],
+      "contexto": "Andreu Solé aceptó la propuesta de Algoritmia y firmó la petición de cambio CR-004. La Fase 1 incluye ahora las órdenes de producción sencillas con listas de materiales y rutas para tres familias de producto. El precio cerrado pasa de 386.500 EUR a 414.400 EUR y la salida a producción del 2027-01-11 al 2027-02-01. Las inspecciones de calidad siguen en la Fase 2. Este alcance sustituye al del resumen del 2026-09-21.",
+      "datos": [
+        "CR-004 firmada el 2026-09-25",
+        "Fase 1 ampliada con órdenes de producción sencillas, listas de materiales y rutas para 3 familias de producto",
+        "Precio cerrado: 414.400 EUR (antes 386.500 EUR)",
+        "Go-live: 2027-02-01 (antes 2027-01-11)",
+        "Calidad (inspecciones) permanece en la Fase 2"
+      ],
+      "decisiones": [
+        {
+          "decision": "Incluir las órdenes de producción sencillas en la Fase 1 con precio cerrado de 414.400 EUR y go-live el 2027-02-01 (CR-004)",
+          "quien": "Andreu Solé",
+          "alcance": "Norvent — Rollout D365 F&O"
+        }
+      ],
+      "pendientes": [
+        {
+          "accion": "Actualizar el plan del proyecto con el go-live del 2027-02-01",
+          "responsable": "Marta Vilalta",
+          "vencimiento": "2026-09-30"
+        }
+      ],
+      "posiciones": [],
+      "estado": {
+        "anterior": "Propuesta de 180 horas pendiente de aceptación",
+        "nuevo": "CR-004 firmada: alcance, precio y fecha vigentes"
+      }
+    },
+    {
+      "tema": "Norvent Rollout: días de los usuarios clave en noviembre",
+      "tipo": "correo",
+      "cliente": "Norvent Climatización",
+      "proyecto": "Norvent — Rollout D365 F&O",
+      "fecha": "2026-09-25",
+      "canal": [
+        "Correo"
+      ],
+      "asunto": "Norvent · Disponibilidad usuarios clave",
+      "participantes": [
+        {
+          "nombre": "Andreu Solé",
+          "organizacion": "Norvent Climatización, dirección de operaciones"
+        },
+        {
+          "nombre": "Marta Vilalta",
+          "organizacion": "Algoritmia, PM"
+        }
+      ],
+      "contexto": "Andreu Solé confirmó que los usuarios clave de Norvent podrán dedicar 8 días al proyecto en noviembre, repartidos en las semanas del 2 y del 16, frente a los 10 días que había planificado Algoritmia. Marta Vilalta indicó que con 8 días las pruebas de aceptación tendrán que concentrarse en dos bloques de cuatro días.",
+      "datos": [
+        "Usuarios clave: 8 días en noviembre (semanas del 2 y del 16); planificados 10",
+        "Pruebas de aceptación en 2 bloques de 4 días"
+      ],
+      "decisiones": [],
+      "pendientes": [
+        {
+          "accion": "Reorganizar las pruebas de aceptación en dos bloques de cuatro días",
+          "responsable": "Marta Vilalta",
+          "vencimiento": "2026-10-02"
+        }
+      ],
+      "posiciones": [
+        {
+          "parte": "Marta Vilalta",
+          "postura": "Con 8 días hay que concentrar las pruebas en dos bloques",
+          "argumento": "Ocho días no permiten repartir las pruebas como estaba planificado"
+        }
+      ],
+      "estado": {
+        "anterior": "10 días planificados",
+        "nuevo": "8 días confirmados"
+      }
+    },
+    {
+      "tema": "Norvent Portal de proveedores: piloto con 15 proveedores y lectura automática de facturas solo en el piloto",
+      "tipo": "correo",
+      "cliente": "Norvent Climatización",
+      "proyecto": "Norvent — Portal de proveedores (Power Pages)",
+      "fecha": "2026-09-25",
+      "canal": [
+        "Correo"
+      ],
+      "asunto": "Portal proveedores · Decisión de piloto",
+      "participantes": [
+        {
+          "nombre": "Carla Ribó",
+          "organizacion": "Norvent Climatización, responsable de compras"
+        },
+        {
+          "nombre": "Laia Puig",
+          "organizacion": "Algoritmia, consultora Power Platform"
+        },
+        {
+          "nombre": "Marta Vilalta",
+          "organizacion": "Algoritmia, PM"
+        }
+      ],
+      "contexto": "Carla Ribó decidió que el piloto del portal arranque con 15 proveedores el 2026-11-16 e incluya la subida de facturas con lectura automática de AI Builder, solo para el piloto. Al terminar se decidirá con datos reales de precisión y coste si se extiende a los 200 proveedores activos. Las facturas con confianza inferior al 90 % irán a revisión manual.",
+      "datos": [
+        "Piloto: 15 proveedores, inicio 2026-11-16",
+        "Lectura automática de facturas con AI Builder solo en el piloto",
+        "Umbral de revisión manual: confianza inferior al 90 %",
+        "Extensión a los 200 proveedores activos: se decide tras el piloto"
+      ],
+      "decisiones": [
+        {
+          "decision": "Arrancar el piloto con 15 proveedores el 2026-11-16 con lectura automática de facturas solo en el piloto",
+          "quien": "Carla Ribó",
+          "alcance": "Norvent — Portal de proveedores (Power Pages)"
+        }
+      ],
+      "pendientes": [
+        {
+          "accion": "Preparar la lista de los 15 proveedores del piloto",
+          "responsable": "Carla Ribó",
+          "vencimiento": "2026-10-30"
+        }
+      ],
+      "posiciones": [],
+      "estado": {
+        "anterior": "Estimación pendiente de decisión",
+        "nuevo": "Piloto decidido"
+      }
+    },
+    {
+      "tema": "Alvear WMS-F&O: idempotencia implementada en DEV y repetición de la prueba sin duplicados",
+      "tipo": "correo",
+      "cliente": "Grupo Alvear Logística",
+      "proyecto": "Alvear — Integración WMS-F&O",
+      "fecha": "2026-09-25",
+      "canal": [
+        "Correo"
+      ],
+      "asunto": "WMS · Resultado de la prueba de idempotencia",
+      "participantes": [
+        {
+          "nombre": "Joan Escolà",
+          "organizacion": "Algoritmia, desarrollador F&O"
+        },
+        {
+          "nombre": "Pau Ferrer",
+          "organizacion": "Grupo Alvear Logística, IT manager"
+        }
+      ],
+      "contexto": "Joan Escolà implementó la idempotencia con WmsMessageId en DEV antes de lo previsto y repitió la prueba: de 500 recepciones, 0 duplicados, con 61 reintentos del WMS descartados por la clave. Pau Ferrer confirmó los resultados y pidió repetir la prueba con 2.000 recepciones para reproducir un día completo de volumen.",
+      "datos": [
+        "Prueba: 500 recepciones, 0 duplicados",
+        "61 reintentos del WMS descartados por WmsMessageId",
+        "Siguiente prueba: 2.000 recepciones (volumen de un día completo)"
+      ],
+      "decisiones": [],
+      "pendientes": [
+        {
+          "accion": "Repetir la prueba con 2.000 recepciones",
+          "responsable": "Joan Escolà",
+          "vencimiento": "2026-09-30"
+        }
+      ],
+      "posiciones": [],
+      "estado": {
+        "anterior": "Duplicados del 7,4 %",
+        "nuevo": "0 duplicados en la prueba de 500 recepciones"
+      }
+    }
+  ],
+  "control": {
+    "fuente": "correo",
+    "hilos_detectados": 40,
+    "hilos_leidos": 40,
+    "hilos_con_item": 4,
+    "cobertura_completa": true,
+    "motivo_cobertura": "ninguno",
+    "items_sin_proyecto": 0,
+    "descartados": [
+      {
+        "motivo": "notificaciones automáticas y avisos de sistema",
+        "n": 31,
+        "ejemplos": [
+          "Resumen semanal de errores de integración",
+          "Confirmación de copia de seguridad nocturna"
+        ]
+      },
+      {
+        "motivo": "newsletters y marketing",
+        "n": 3,
+        "ejemplos": [
+          "Novedades de la comunidad de Dynamics 365"
+        ]
+      },
+      {
+        "motivo": "invitaciones y respuestas de calendario sin cuerpo",
+        "n": 2,
+        "ejemplos": [
+          "Cierre de semana"
+        ]
+      }
+    ]
+  }
+}
